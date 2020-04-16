@@ -1,4 +1,4 @@
-_# PsycoPG-asennus._
+# PSYCOPG-ASENNUS.
 
 Avaa selaimella "pypi.org/project/psycopg2/"-sivusto.
 
